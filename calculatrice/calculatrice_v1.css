@@ -1,0 +1,41 @@
+*{
+  box-sizing: border-box;
+}
+h1 {
+  border-bottom: dashed 7px green;
+  text-align: center;
+  padding: 50px;
+  width: 47%;
+  margin: auto;
+  color: yellowgreen;
+  text-transform: uppercase;
+}
+html, body {
+  height: 100%;
+  text-align: center;
+}
+#app {
+  height: 50%;
+  width: 50%;
+  margin:auto;
+  padding: 15px;
+}
+table {
+  height: 100%;
+  width: 100%;
+}
+td {
+  padding: 0%;
+}
+input, button {
+  height: 100%;
+  width: 100%;
+  font-weight: bold;
+}
+button:hover {
+  color: blue;
+  border: solid 5px green;
+}
+input {
+  text-align: right;
+}

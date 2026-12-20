@@ -1,0 +1,23 @@
+body {
+    margin: 0%;
+    padding: 0%;
+}
+
+#application {
+    margin: auto;
+    margin: 50px;
+    padding: 1.5px;
+}
+#application > tableinput {
+    width: 100%;
+    box-sizing: border-box;
+}
+h1 {
+    text-transform: uppercase;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-bottom: double 5px green;
+    padding: 2.5%;
+    margin: 50px;
+    color: yellow;
+}
